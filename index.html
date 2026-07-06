@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Campus Photo Booth Strip Generator</title>
+
+  <!-- Cute Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating Hearts Background -->
+  <div class="floating-hearts"></div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <h1 class="logo">📸 Photo Booth</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#templates">Templates</a></li>
+        <li><a href="#customize">Customize</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h2>Create Your Campus Photo Booth Memories ✨</h2>
+      <p>
+        Design cute and personalized photo strips for college events,
+        friendships, crush memories, farewell moments, and unforgettable days 💖
+      </p>
+      <button class="hero-btn">Start Creating</button>
+    </div>
+
+    <div class="hero-preview">
+      <div class="mini-strip">
+        <div class="mini-photo"></div>
+        <div class="mini-photo"></div>
+        <div class="mini-photo"></div>
+        <div class="mini-photo"></div>
+        <p class="mini-caption">Best Memories 💕</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Templates Section -->
+  <section class="templates" id="templates">
+    <h2>Choose Your Strip Style</h2>
+    <div class="template-cards">
+      <div class="card">
+        <h3>Classic Strip</h3>
+        <p>Simple 4-frame vertical photo booth layout.</p>
+      </div>
+
+      <div class="card">
+        <h3>Polaroid Strip</h3>
+        <p>Soft pastel frames with extra cute caption space.</p>
+      </div>
+
+      <div class="card">
+        <h3>Event Theme Strip</h3>
+        <p>Perfect for culturals, farewell, college day and bestie moments.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customize Section -->
+  <section class="customize" id="customize">
+    <h2>Customize Your Photo Strip</h2>
+
+    <div class="customize-container">
+      <!-- Controls -->
+      <div class="controls">
+        <label for="stripTitle">Strip Title</label>
+        <input type="text" id="stripTitle" placeholder="Enter strip title" />
+
+        <label for="stripCaption">Caption</label>
+        <input type="text" id="stripCaption" placeholder="Enter a cute caption" />
+
+        <label for="themeColor">Choose Theme Color</label>
+        <input type="color" id="themeColor" value="#ffd6e7" />
+
+        <label for="photo1">Upload Photo 1</label>
+        <input type="file" id="photo1" accept="image/*" />
+
+        <label for="photo2">Upload Photo 2</label>
+        <input type="file" id="photo2" accept="image/*" />
+
+        <label for="photo3">Upload Photo 3</label>
+        <input type="file" id="photo3" accept="image/*" />
+
+        <label for="photo4">Upload Photo 4</label>
+        <input type="file" id="photo4" accept="image/*" />
+
+        <button id="applyBtn">Apply Changes</button>
+        <button id="downloadBtn" type="button">Download Strip</button>
+      </div>
+
+      <!-- Preview Area -->
+      <div class="preview-area">
+        <div class="photo-strip" id="photoStrip">
+          <h3 id="previewTitle"></h3>
+
+          <div class="photo-box">
+            <img id="previewImg1" alt="Preview 1" />
+          </div>
+
+          <div class="photo-box">
+            <img id="previewImg2" alt="Preview 2" />
+          </div>
+
+          <div class="photo-box">
+            <img id="previewImg3" alt="Preview 3" />
+          </div>
+
+          <div class="photo-box">
+            <img id="previewImg4" alt="Preview 4" />
+          </div>
+
+          <p id="previewCaption"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="gallery" id="gallery">
+    <h2>Popular Memory Themes</h2>
+    <div class="gallery-grid">
+      <div class="theme-card">Farewell Day 🎓</div>
+      <div class="theme-card">College Culturals 🎉</div>
+      <div class="theme-card">Sports Day 🏏</div>
+      <div class="theme-card">Friends Forever 💕</div>
+      <div class="theme-card">Crush Diaries 🌚</div>
+      <div class="theme-card">Department Memories 📚</div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Campus Photo Booth Strip Generator © 2026 | Made with love for cute memories 📷💖</p>
+  </footer>
+
+  <!-- Download strip library -->
+  <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
